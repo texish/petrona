@@ -12,6 +12,6 @@ Add it to a project:
 
 and name it in the document:
 
-    \typeface{petrona}
+    \setmainfont{Petrona}
 
 The license is the SIL Open Font License 1.1. Its text is in `LICENSE` and beside the fonts.
